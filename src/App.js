@@ -1,6 +1,7 @@
 // Components
 import Title from './Components/Title';
 import SideBar from './Components/SideBar.js';
+import Countdown from './Components/Countdown.js'
 //== Components ==
 
 // React Imports
@@ -18,9 +19,10 @@ function App() {
 
       <main className='main'>
         <Title/>
-        <p className="section-name">{active === 'stopwatch' ? "Stopwatch" : "Countdown"}</p>
+        {active === "countdown"
+          ? <Countdown />
+          : <p className="section-name">{active === 'stopwatch' ? "Stopwatch" : "Countdown"}</p>}
       </main>
-      
     </div>
   );
 }
