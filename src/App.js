@@ -1,23 +1,26 @@
-import logo from './logo.svg';
+// Components
+import Title from './Components/Title';
+import SideBar from './Components/SideBar.js';
+//== Components ==
+
+// React Imports
+import { useState } from 'react';
+//== React Imports ==
+
 import './App.css';
 
 function App() {
+  const [active, setActive] = useState("stopwatch");
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <SideBar active={active} onChange={setActive} />
+
+      <main className='main'>
+        <Title/>
+        <p className="section-name">{active === 'stopwatch' ? "Stopwatch" : "Countdown"}</p>
+      </main>
+      
     </div>
   );
 }

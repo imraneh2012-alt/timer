@@ -1,0 +1,65 @@
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  padding: 1.5rem .75rem;
+  background: var(--surface);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  width: 100%;
+  padding: .75rem 1rem;
+
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--muted);
+
+  font: 500 1rem var(--font);
+  text-align: left;
+  cursor: pointer;
+  transition: background .3s var(--ease-smooth), color .3s;
+}
+
+.nav-item:hover { color: var(--ink); }
+.nav-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.nav-item.active {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
+.nav-item.active .icon {
+  color: var(--accent);
+  font-variation-settings: "FILL" 1;
+}
+
+.icon {
+  font-family: "Material Symbols Rounded";
+  font-size: 24px;
+  line-height: 1;
+  font-variation-settings: "FILL" 0;
+  transition: font-variation-settings .3s;
+}
+
+@media (max-width: 640px) {
+  .sidebar {
+    height: 20vh;
+    width: 100%;
+    flex-direction: row;
+    padding: .5rem;
+  }
+
+  .nav-item {
+    flex-direction: column;
+    gap: .25rem;
+    font-size: .8rem;
+    text-align: center;
+  }
+}
