@@ -1,0 +1,62 @@
+/* ==========================================================
+   STOPWATCH
+   (uses .controls and .btn from countdown.css)
+   ========================================================== */
+
+
+/* ==========================================================
+   1. Container
+   ========================================================== */
+
+.stopwatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+
+/* ==========================================================
+   2. Display
+   ========================================================== */
+
+.sw-display {
+  font: 700 clamp(3rem, 12vw, 6rem) var(--font);
+  font-variant-numeric: tabular-nums; /* digits same width, no jumping */
+  letter-spacing: -0.02em;
+  contain: layout; /* its changes never move the rest of the page */
+}
+
+
+/* ==========================================================
+   3. Laps
+   ========================================================== */
+
+.laps {
+  width: min(100%, 26rem);
+  max-height: 16rem;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+  overscroll-behavior: contain; /* scrolling the laps doesn't scroll the page */
+}
+
+.laps li {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 1.5rem;
+  padding: .65rem .5rem;
+  border-bottom: 1px solid var(--surface);
+  font-variant-numeric: tabular-nums;
+}
+
+.lap-number {
+  color: var(--muted);
+  text-align: left;
+}
+
+.lap-total {
+  color: var(--muted);
+}

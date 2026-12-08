@@ -30,7 +30,7 @@
   }
 }
 
-.main {
+.main, .main2 {
   position: absolute;
   right: 500px;
   top: 10px;
@@ -72,7 +72,11 @@ html,
   .App { flex-direction: column-reverse; }
 
   .main{
-    right: 200px;
+    right: 120px;
+  }
+
+  .main2{
+    right: 120px;
   }
 }
 
@@ -80,15 +84,39 @@ html,
   .App { flex-direction: column-reverse; }
 
   .main{
-    right: 150px;
+    right: 80px;
+  }
+
+  .main2{
+    right: 40px;
   }
 }
 
-@media (max-width: 370px) {
+@media (max-width: 320px){
   .App { flex-direction: column-reverse; }
 
   .main{
-    right: 110px;
+    right: 40px;
+  }
+
+  .main2{
+    top: 0px;
+    bottom: 50px;
+    right: 20px;
+    transform: scale(0.8);
+    padding: 0px 4px;
+  }
+}
+
+@media (max-width: 370px) and (min-width: 321px) {
+  .App { flex-direction: column-reverse; }
+
+  .main{
+    right: 55px;
+  }
+
+  .main2{
+    right: 20px;
   }
 }
 
@@ -98,12 +126,20 @@ html,
   .main{
     right: 410px;
   }
+
+  .main2{
+    right: 410px;
+  }
 }
 
 @media (max-width: 1050px) and (min-width: 1000px) {
   .App { flex-direction: column-reverse; }
 
   .main{
+    right: 330px;
+  }
+
+  .main2{
     right: 330px;
   }
 }
